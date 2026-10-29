@@ -35,6 +35,10 @@ date: 2022-11-27 21:33:22
 
 # 📚 Publications
 
+- C. Feng, **Y. Xu** and S. Shen. FC-Vision: Real-Time Visibility-Aware Replanning for Occlusion-Free Aerial Target Structure Scanning in Unknown Environments. IEEE Robotics and Automation Letters, 11(8), pp. 9907-9914, August 2026. Video: [YouTube](https://youtu.be/H3C42zlDOAI)
+
+- H. Li, **Y. Xu**, C. Feng, B. Zhou and S. Shen. AD-Planner: Adaptive In-Flight Delivery Using a Quadrotor With a Suspended Payload. IEEE Transactions on Robotics, 42, pp. 3304-3323, 2026. Video: [YouTube](https://youtu.be/gx-OYG38vjs)
+
 - X. Lu, Y. Zhou, J. Mai, K. Dai, **Y. Xu** and S. Shen. Event-based visual-inertial state estimation for high-speed maneuvers. IEEE Transactions on Robotics, 0(0), pp. 0-0, June 2025. [Bilibili](https://b23.tv/DOf4rGS)
 
 - L. Wang, Y. Ning, H. Chen, P. Liu, **Y. Xu**, H. Xu, X. Lyu and S. Shen. Autonomous flights inside narrow tunnels. IEEE Transactions on Robotics, 0(0), pp. 0-0, February 2025. Video: [YouTube](https://youtu.be/S20QSIypYgY)
