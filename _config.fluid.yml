@@ -206,7 +206,7 @@ iconfont: //at.alicdn.com/t/font_1736178_lbnruvf0jn.css
 # Navbar
 navbar:
   # The title on the left side of the navigation bar. If empty, it is based on `title` in hexo config
-  blog_title: The Road of Full Stack
+  blog_title: From Bits to Bots
 
    # Navigation bar frosted glass special animation. It is an experimental feature
   ground_glass:
@@ -633,7 +633,7 @@ about:
   banner_mask_alpha: 0.3
   avatar: /img/tab.jpg
   name: "Yang Xu"
-  intro: "Strive to become a Full Stack Developer and Robotics Researcher"
+  intro: "A Journey Through Embedded Systems, Robotics, and Physical AI."
   # More icons can be found from https://hexo.fluid-dev.com/docs/en/icon/  `class` is the css class of the icon. If adding `qrcode`, The icon is no longer a link, but a hovering QR code
   icons:
     - { class: "iconfont icon-github-fill", link: "https://github.com/jason-xy", tip: "GitHub" }

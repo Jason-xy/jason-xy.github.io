@@ -17,7 +17,7 @@ date: 2022-11-27 21:33:22
   **MPhil. in Intelligent Construction and Robotics, Division of Emerging Interdisciplinary Areas**
   - **GPA**: 3.87 / 4.30
 
-- **📅 Sep 2025 - Now**
+- **📅 Sep 2025 - Present**
   **🏛 Hong Kong University of Science and Technology**
   **PhD. Student in Electronic and Computer Engineering, School of Engineering**
 
@@ -33,19 +33,26 @@ date: 2022-11-27 21:33:22
   - **Pre-research Team** (Leader: Yi.lin):
   - **Car-Mounted Drone System**: Developed a demo for automated landing on a moving platform below 30 km/h, Independently implemented marker-based positioning for DJI Mavic 3
 
+- **📅 Jun 2026 - Present**
+  **🏢 ZYT - Physical AI Research Intern**
+  - **Foundation Models Team** (Leader: peiliang.li):
+    - **System 0 for Quadrotor**: End-to-end flight control for quadrotors with generalization across sensing conditions and vehicle dynamics.
+
 # 📚 Publications
 
-- C. Feng, **Y. Xu** and S. Shen. FC-Vision: Real-Time Visibility-Aware Replanning for Occlusion-Free Aerial Target Structure Scanning in Unknown Environments. IEEE Robotics and Automation Letters, 11(8), pp. 9907-9914, August 2026. Video: [YouTube](https://youtu.be/H3C42zlDOAI)
+- C. Jiang, Z. Tong, P. Liu, **Y. Xu**, C. Fang, P. Tan and S. Shen. H-OmniStereo: Zero-Shot Omnidirectional Stereo Matching with Heading-Aligned Normal Priors. IEEE Robotics and Automation Letters, pp. 1-8, 2026. [DOI](https://doi.org/10.1109/LRA.2026.3753840) · Video:&nbsp;[YouTube](https://youtu.be/prwpXCU00oE)
 
-- H. Li, **Y. Xu**, C. Feng, B. Zhou and S. Shen. AD-Planner: Adaptive In-Flight Delivery Using a Quadrotor With a Suspended Payload. IEEE Transactions on Robotics, 42, pp. 3304-3323, 2026. Video: [YouTube](https://youtu.be/gx-OYG38vjs)
+- C. Feng, **Y. Xu** and S. Shen. FC-Vision: Real-Time Visibility-Aware Replanning for Occlusion-Free Aerial Target Structure Scanning in Unknown Environments. IEEE Robotics and Automation Letters, 11(8), pp. 9907-9914, August 2026. [DOI](https://doi.org/10.1109/LRA.2026.3709640) · Video:&nbsp;[YouTube](https://youtu.be/H3C42zlDOAI)
 
-- X. Lu, Y. Zhou, J. Mai, K. Dai, **Y. Xu** and S. Shen. Event-based visual-inertial state estimation for high-speed maneuvers. IEEE Transactions on Robotics, 0(0), pp. 0-0, June 2025. [Bilibili](https://b23.tv/DOf4rGS)
+- H. Li, **Y. Xu**, C. Feng, B. Zhou and S. Shen. AD-Planner: Adaptive In-Flight Delivery Using a Quadrotor With a Suspended Payload. IEEE Transactions on Robotics, 42, pp. 3304-3323, 2026. [DOI](https://doi.org/10.1109/TRO.2026.3710425) · Video:&nbsp;[YouTube](https://youtu.be/gx-OYG38vjs)
 
-- L. Wang, Y. Ning, H. Chen, P. Liu, **Y. Xu**, H. Xu, X. Lyu and S. Shen. Autonomous flights inside narrow tunnels. IEEE Transactions on Robotics, 0(0), pp. 0-0, February 2025. Video: [YouTube](https://youtu.be/S20QSIypYgY)
+- X. Lu, Y. Zhou, J. Mai, K. Dai, **Y. Xu** and S. Shen. Event-Based Visual-Inertial State Estimation for High-Speed Maneuvers. IEEE Transactions on Robotics, 41, pp. 4439-4458, June 2025. [DOI](https://doi.org/10.1109/TRO.2025.3584544) · Video:&nbsp;[Bilibili](https://b23.tv/DOf4rGS)
 
-- **Y. Xu**, Q. Huang, S. Shen and H. Yin. Incorporating point uncertainty in radar SLAM. IEEE Robotics and Automation Letters, 10(3), pp. 2168 - 2175, December 2024.
+- L. Wang, Y. Ning, H. Chen, P. Liu, **Y. Xu**, H. Xu, X. Lyu and S. Shen. Autonomous Flights Inside Narrow Tunnels. IEEE Transactions on Robotics, 41, pp. 2230-2250, March 2025. [DOI](https://doi.org/10.1109/TRO.2025.3548525) · Video:&nbsp;[YouTube](https://youtu.be/S20QSIypYgY)
 
-- P. Liu, C. Feng, **Y. Xu**, Y. Ning, H. Xu and S. Shen. OmniNxt: a fully open-source and compact aerial robot with omnidirectional visual perception. In Proc. of the IEEE/RSJ International Conference on Robotics and Automation (IROS), Abu Dhabi, UAE, October 2024. Video: [YouTube](https://youtu.be/IOuJ7Y6dpeY)
+- **Y. Xu**, Q. Huang, S. Shen and H. Yin. Incorporating Point Uncertainty in Radar SLAM. IEEE Robotics and Automation Letters, 10(3), pp. 2168-2175, March 2025. [DOI](https://doi.org/10.1109/LRA.2025.3527344)
+
+- P. Liu, C. Feng, **Y. Xu**, Y. Ning, H. Xu and S. Shen. OmniNxt: A Fully Open-source and Compact Aerial Robot with Omnidirectional Visual Perception. In Proc. of the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Abu Dhabi, UAE, pp. 10605-10612, October 2024. [DOI](https://doi.org/10.1109/IROS58592.2024.10802134) · Video:&nbsp;[YouTube](https://youtu.be/IOuJ7Y6dpeY)
 
 # 🏆 Awards
 
